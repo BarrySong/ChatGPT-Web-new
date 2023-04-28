@@ -280,7 +280,7 @@ export function Settings() {
             {checkingUpdate ? (
               <div />
             ) : hasNewVersion ? (
-              <Link href=“https://www.youpumao.xyz/jMJJ7n” target="_blank" className="link">
+              <Link href="https://www.youpumao.xyz/ZRb2aq" target="_blank" className="link">
                 {Locale.Settings.Update.GoToUpdate}
               </Link>
             ) : (
