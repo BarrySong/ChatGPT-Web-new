@@ -134,7 +134,7 @@ const cn = {
     Token: {
         Title: "辅助密钥",
         SubTitle: "测试中,暂未开放",
-        Placeholder: "<span>test</span>",
+        Placeholder: "-", //占位符-
       },
 
      Usage: {
