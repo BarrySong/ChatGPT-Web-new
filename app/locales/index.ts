@@ -60,7 +60,7 @@ export function changeLang(lang: Lang) {
 }
 
 export default {
-  en: EN,
-//  cn: CN,
+//  en: EN,
+  cn: CN,
 //  tw: TW,
 }[getLang()] as typeof CN;
