@@ -96,9 +96,9 @@ export function SideBar(props: { className?: string }) {
       }`}
     >
       <div className={styles["sidebar-header"]}>
-        <div className={styles["sidebar-title"]}>ChatGPT Next</div>
+        <div className={styles["sidebar-title"]}>Talk AI</div>
         <div className={styles["sidebar-sub-title"]}>
-          Build your own AI assistant.
+          积极运用AI的打工人将带来巨大的竞争优势！！信息发布站:http://barrysong.vip:88
         </div>
         <div className={styles["sidebar-logo"] + " no-dark"}>
           <ChatGptIcon />
