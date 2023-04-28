@@ -5,8 +5,8 @@ import CN from "./cn";
 export type { LocaleType } from "./cn";
 
 export const AllLangs = [
-  "en",
-//  "cn",
+//  "en",
+  "cn",
 //  "tw",
 
 ] as const;
@@ -51,7 +51,7 @@ export function getLang(): Lang {
     }
   }
 
-  return "en";
+  return "cn";
 }
 
 export function changeLang(lang: Lang) {
