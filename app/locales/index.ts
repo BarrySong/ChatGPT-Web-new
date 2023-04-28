@@ -1,13 +1,13 @@
 import CN from "./cn";
-import EN from "./en";
-import TW from "./tw";
+//import EN from "./en";
+//import TW from "./tw";
 
 export type { LocaleType } from "./cn";
 
 export const AllLangs = [
   "en",
-  "cn",
-  "tw",
+//  "cn",
+//  "tw",
 
 ] as const;
 export type Lang = (typeof AllLangs)[number];
@@ -61,6 +61,6 @@ export function changeLang(lang: Lang) {
 
 export default {
   en: EN,
-  cn: CN,
-  tw: TW,
+//  cn: CN,
+//  tw: TW,
 }[getLang()] as typeof CN;
