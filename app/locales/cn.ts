@@ -4,7 +4,7 @@ const cn = {
   WIP: "该功能仍在开发中……",
   Error: {
     Unauthorized:
-      "现在是未授权状态，请点击左下角[设置](/#/settings)按钮输入访问密码。",
+      "本站为付费模式，首次使用请先阅读http://barrysong.vip:88 。",
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} 条对话`,
@@ -58,7 +58,7 @@ const cn = {
   },
   Settings: {
     Title: "设置",
-    SubTitle: "设置选项",
+    SubTitle: "使用手册http://barrysong.vip:88",
     Actions: {
       ClearAll: "清除所有数据",
       ResetAll: "重置所有选项",
@@ -89,12 +89,12 @@ const cn = {
     },
 
     Update: {
-      Version: (x: string) => `当前版本：${x}`,
+      Version: (x: string) => `免魔法版ChatGPT`,
       IsLatest: "已是最新版本",
       CheckUpdate: "检查更新",
       IsChecking: "正在检查更新...",
-      FoundUpdate: (x: string) => `发现新版本：${x}`,
-      GoToUpdate: "前往更新",
+      FoundUpdate: (x: string) => `采用官方ChatGPT数据接口`,
+      GoToUpdate: "点我购买授权码",
     },
     SendKey: "发送键",
     Theme: "主题",
