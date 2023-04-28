@@ -9,7 +9,7 @@ import ChatGptIcon from "../icons/chatgpt.svg";
 import AddIcon from "../icons/add.svg";
 import CloseIcon from "../icons/close.svg";
 import MaskIcon from "../icons/mask.svg";
-import PluginIcon from "../icons/plugin.svg";
+//import PluginIcon from "../icons/plugin.svg";
 import HandbookIcon from "../icons/handbook.svg";
 
 import Locale from "../locales";
@@ -114,7 +114,7 @@ export function SideBar(props: { className?: string }) {
           onClick={() => navigate(Path.NewChat, { state: { fromHome: true } })}
           shadow
         />
-        <IconButton
+/*        <IconButton
           icon={<PluginIcon />}
           text={shouldNarrow ? undefined : Locale.Plugin.Name}
           className={styles["sidebar-bar-button"]}
@@ -122,7 +122,7 @@ export function SideBar(props: { className?: string }) {
           shadow
         />
       </div>
-
+*/
       <div
         className={styles["sidebar-body"]}
         onClick={(e) => {
