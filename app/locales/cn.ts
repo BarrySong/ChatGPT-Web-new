@@ -131,7 +131,11 @@ const cn = {
       SubTitle: "当未压缩的历史消息超过该值时，将进行压缩",
     },
 
-
+    Token: {
+        Title: "辅助密钥",
+        SubTitle: "测试中,暂未开放",
+        Placeholder: "test",
+      },
 
      Usage: {
        Title: "余额查询",
@@ -140,7 +144,7 @@ const cn = {
        },
        IsChecking: "正在检查…",
        Check: "重新检查",
-       NoAccess: "输入 API Key 或访问密码查看余额",
+       NoAccess: "输入访问密码查看余额",
      },
     
     AccessCode: {
