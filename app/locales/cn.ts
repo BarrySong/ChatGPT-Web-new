@@ -184,9 +184,6 @@ const cn = {
     Edit: "当前对话设置",
     Add: "新增预设对话",
   },
-  Plugin: {
-    Name: "插件",
-  },
   Mask: {
     Name: "面具",
     Page: {
