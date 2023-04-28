@@ -25,7 +25,7 @@ import { copyToClipboard } from "../utils";
 import Link from "next/link";
 import { Path, UPDATE_URL } from "../constant";
 import { Prompt, SearchService, usePromptStore } from "../store/prompt";
-//import { ErrorBoundary } from "./error";
+import { ErrorBoundary } from "./error";
 import { InputRange } from "./input-range";
 import { useNavigate } from "react-router-dom";
 import { Avatar, AvatarPicker } from "./emoji";
@@ -413,7 +413,7 @@ export function Settings() {
           ) : (
             <></>
           )}
-{*/
+
           <ListItem
             title={Locale.Settings.Token.Title}
             subTitle={Locale.Settings.Token.SubTitle}
@@ -427,7 +427,7 @@ export function Settings() {
               }}
             />
           </ListItem>
-*/}
+
           <ListItem
             title={Locale.Settings.Usage.Title}
             subTitle={
