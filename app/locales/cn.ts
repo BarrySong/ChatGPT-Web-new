@@ -71,6 +71,7 @@ const cn = {
       All: "所有语言",
       Options: {
         cn: "简体中文",
+/*      
         en: "English",
         tw: "繁體中文",
         es: "Español",
@@ -78,6 +79,7 @@ const cn = {
         tr: "Türkçe",
         jp: "日本語",
         de: "Deutsch",
+*/
       },
     },
     Avatar: "头像",
