@@ -413,7 +413,7 @@ export function Settings() {
           ) : (
             <></>
           )}
-
+{*/
           <ListItem
             title={Locale.Settings.Token.Title}
             subTitle={Locale.Settings.Token.SubTitle}
@@ -427,7 +427,7 @@ export function Settings() {
               }}
             />
           </ListItem>
-
+*/}
           <ListItem
             title={Locale.Settings.Usage.Title}
             subTitle={
