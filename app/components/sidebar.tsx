@@ -10,6 +10,7 @@ import AddIcon from "../icons/add.svg";
 import CloseIcon from "../icons/close.svg";
 import MaskIcon from "../icons/mask.svg";
 import PluginIcon from "../icons/plugin.svg";
+import HandbookIcon from "../icons/handbook.svg";
 
 import Locale from "../locales";
 
@@ -149,6 +150,11 @@ export function SideBar(props: { className?: string }) {
           <div className={styles["sidebar-action"]}>
             <a href="https://www.youpumao.xyz/jMJJ7n" target="_blank">
               <IconButton icon={<StoreIcon />} shadow />
+            </a>
+          </div>
+          <div className={styles["sidebar-action"]}>
+            <a href="http://barrysong.vip:88" target="_blank">
+              <IconButton icon={<HandbookIcon />} shadow />
             </a>
           </div>
         </div>
