@@ -425,6 +425,7 @@ export function Settings() {
               onChange={(e) => {
                 accessStore.updateToken(e.currentTarget.value);
               }}
+              disabled //添加这一行来禁用输入框 
             />
           </ListItem>
 
