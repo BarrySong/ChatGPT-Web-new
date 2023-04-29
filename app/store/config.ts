@@ -26,7 +26,7 @@ export const DEFAULT_CONFIG = {
   sendPreviewBubble: true,
   sidebarWidth: 300,
 
-  disablePromptHint: true,
+  disablePromptHint: false,
 
   dontShowMaskSplashScreen: false, // dont show splash screen when create chat
 
