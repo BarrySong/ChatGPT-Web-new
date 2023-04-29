@@ -461,11 +461,11 @@ export function Settings() {
           >
             <input
               type="checkbox"
-              checked={config.disablePromptHint}
+              checked={config.airole}
               onChange={(e) =>
                 updateConfig(
                   (config) =>
-                    (config.disablePromptHint = e.currentTarget.checked),
+                    (config.airole = e.currentTarget.checked),
                 )
               }
             ></input>
