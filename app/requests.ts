@@ -95,7 +95,7 @@ export async function requestChat(
     console.error("[Request Chat] ", error, res.body);
   }
 }
-
+/*
 export async function requestUsage() {
   const formatDate = (d: Date) =>
     `${d.getFullYear()}-${(d.getMonth() + 1).toString().padStart(2, "0")}-${d
@@ -107,7 +107,7 @@ export async function requestUsage() {
   const startOfMonth = new Date(new Date().getFullYear(), new Date().getMonth(), 1);
   const startDate = formatDate(startOfMonth);
   const endDate = formatDate(now);
-
+*/
   const [used, subs] = await Promise.all([
     requestOpenaiClient(
       `dashboard/billing/usage?start_date=${startDate}&end_date=${endDate}`,
