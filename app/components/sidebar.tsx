@@ -155,7 +155,7 @@ export function SideBar(props: { className?: string }) {
             </a>
           </div>
           <div className={styles["sidebar-action"]}>
-            <a href="http://barrysong.vip:88" target="_blank">
+            <a href="http://barrysong.vip:88 " target="_blank">
               <IconButton icon={<HandbookIcon />} shadow />
             </a>
           </div>
