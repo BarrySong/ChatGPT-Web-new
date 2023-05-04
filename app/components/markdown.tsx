@@ -6,13 +6,14 @@ import RehypeKatex from "rehype-katex";
 import RemarkGfm from "remark-gfm";
 import RehypeHighlight from "rehype-highlight";
 import { useRef, useState, RefObject, useEffect } from "react";
- import { copyToClipboard } from "../utils";
+import { copyToClipboard } from "../utils";
 
- import LoadingIcon from "../icons/three-dots.svg";
+import LoadingIcon from "../icons/three-dots.svg";
+import React from "react";
 
- export function PreCode(props: { children: any }) {
-   const ref = useRef<HTMLPreElement>(null);
-  
+export function PreCode(props: { children: any }) {
+  const ref = useRef<HTMLPreElement>(null);
+
   return (
     <pre ref={ref}>
       <span
@@ -26,79 +27,87 @@ import { useRef, useState, RefObject, useEffect } from "react";
       ></span>
       {props.children}
     </pre>
-   );
- }
+  );
+}
 
- export function Markdown(
-   props: {
-     content: string;
-Expand All	@@ -38,69 +65,49 @@ export function Markdown(
-   } & React.DOMAttributes<HTMLDivElement>,
- ) {
-   const mdRef = useRef<HTMLDivElement>(null);
+function _MarkDownContent(props: { content: string }) {
+  return (
+    <ReactMarkdown
+      remarkPlugins={[RemarkMath, RemarkGfm, RemarkBreaks]}
+      rehypePlugins={[
+        RehypeKatex,
+        [
+          RehypeHighlight,
+          {
+            detect: false,
+            ignoreMissing: true,
+          },
+        ],
+      ]}
+      components={{
+        pre: PreCode,
+      }}
+      linkTarget={"_blank"}
+    >
+      {props.content}
+    </ReactMarkdown>
+  );
+}
 
-   const parent = props.parentRef.current;
-   const md = mdRef.current;
-   const rendered = useRef(true); // disable lazy loading for bad ux
-   const [counter, setCounter] = useState(0);
+export const MarkdownContent = React.memo(_MarkDownContent);
 
-   useEffect(() => {
-     // to triggr rerender
-     setCounter(counter + 1);
-     // eslint-disable-next-line react-hooks/exhaustive-deps
-   }, [props.loading]);
+export function Markdown(
+  props: {
+    content: string;
+    loading?: boolean;
+    fontSize?: number;
+    parentRef: RefObject<HTMLDivElement>;
+  } & React.DOMAttributes<HTMLDivElement>,
+) {
+  const mdRef = useRef<HTMLDivElement>(null);
+  const renderedHeight = useRef(0);
+  const inView = useRef(false);
 
-   const inView =
-     rendered.current ||
-     (() => {
-       if (parent && md) {
-         const parentBounds = parent.getBoundingClientRect();
-         const mdBounds = md.getBoundingClientRect();
-         const isInRange = (x: number) =>
-           x <= parentBounds.bottom && x >= parentBounds.top;
-         const inView = isInRange(mdBounds.top) || isInRange(mdBounds.bottom);
+  const parent = props.parentRef.current;
+  const md = mdRef.current;
 
-         if (inView) {
-           rendered.current = true;
-         }
+  if (parent && md) {
+    const parentBounds = parent.getBoundingClientRect();
+    const twoScreenHeight = Math.max(500, parentBounds.height * 2);
+    const mdBounds = md.getBoundingClientRect();
+    const isInRange = (x: number) =>
+      x <= parentBounds.bottom + twoScreenHeight &&
+      x >= parentBounds.top - twoScreenHeight;
+    inView.current = isInRange(mdBounds.top) || isInRange(mdBounds.bottom);
+  }
 
-         return inView;
-       }
-     })();
+  if (inView.current && md) {
+    renderedHeight.current = Math.max(
+      renderedHeight.current,
+      md.getBoundingClientRect().height,
+    );
+  }
 
-   const shouldLoading = props.loading || !inView;
-
-   return (
-     <div
-       className="markdown-body"
-       style={{ fontSize: `${props.fontSize ?? 14}px` }}
-       ref={mdRef}
-       onContextMenu={props.onContextMenu}
-       onDoubleClickCapture={props.onDoubleClickCapture}
-     >
-       {shouldLoading ? (
-         <LoadingIcon />
-       ) : (
-         <ReactMarkdown
-           remarkPlugins={[RemarkMath, RemarkGfm, RemarkBreaks]}
-           rehypePlugins={[
-             RehypeKatex,
-             [
-               RehypeHighlight,
-               {
-                 detect: false,
-                 ignoreMissing: true,
-               },
-             ],
-           ]}
-           components={{
-             pre: PreCode,
-           }}
-           linkTarget={"_blank"}
-         >
-           {props.content}
-         </ReactMarkdown>
-       )}
-     </div>
-   );
- }
+  return (
+    <div
+      className="markdown-body"
+      style={{
+        fontSize: `${props.fontSize ?? 14}px`,
+        height:
+          !inView.current && renderedHeight.current > 0
+            ? renderedHeight.current
+            : "auto",
+      }}
+      ref={mdRef}
+      onContextMenu={props.onContextMenu}
+      onDoubleClickCapture={props.onDoubleClickCapture}
+    >
+      {inView.current &&
+        (props.loading ? (
+          <LoadingIcon />
+        ) : (
+          <MarkdownContent content={props.content} />
+        ))}
+    </div>
+  );
+}
