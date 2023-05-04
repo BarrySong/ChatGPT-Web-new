@@ -4,7 +4,7 @@ const cn = {
   WIP: "该功能仍在开发中……",
   Error: {
     Unauthorized:
-      "本站为付费模式，首次使用请先阅读http://barrysong.vip:88 。",
+      "本站为付费模式，首次使用请先阅读http://barrysong.vip",
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} 条对话`,
