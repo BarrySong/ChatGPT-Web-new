@@ -296,10 +296,7 @@ export function MaskPage() {
                 icon={<AddIcon />}
                 text={Locale.Mask.Page.Create}
                 bordered
-                onClick={() => {
-                   const createdMask = maskStore.create();
-                   setEditingMaskId(createdMask.id);
-                 }}
+                onClick={() => maskStore.create()}
               />
             </div>
           </div>
