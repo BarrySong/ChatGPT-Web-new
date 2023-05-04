@@ -12,6 +12,7 @@ import { useRef, useState, RefObject, useEffect } from "react";
 
  export function PreCode(props: { children: any }) {
    const ref = useRef<HTMLPreElement>(null);
+  
   return (
     <pre ref={ref}>
       <span
