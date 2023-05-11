@@ -4,9 +4,9 @@ const cn = {
   WIP: "该功能仍在开发中……",
   Error: {
     Unauthorized:
-      "本站为付费模式，点击左下角购物篮获取授权码
+      `本站为付费模式，点击左下角购物篮获取授权码
        常见问题与使用说明👉http://barrysong.vip
-       欢迎来聊聊🐧QQ群177917190",
+       欢迎来聊聊🐧QQ群177917190`
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} 条对话`,
