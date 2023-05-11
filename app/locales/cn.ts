@@ -3,21 +3,10 @@ import { SubmitKey } from "../store/config";
 const cn = {
   WIP: "该功能仍在开发中……",
   Error: {
-    Unauthorized: (
-      <>
-        本站为付费模式，获取授权码
-        <a href="https://www.youpumao.xyz/jMJJ7n" target="_blank" rel="noopener noreferrer">
-          👉店铺
-        </a>
-        <br />
-        常见问题与使用说明
-        <a href="http://barrysong.vip" target="_blank" rel="noopener noreferrer">
-          👉手册
-        </a>
-        <br />
-        欢迎来聊聊🐧QQ群177917190
-      </>
-    )
+    Unauthorized:
+      `本站为付费模式，点击左下角购物篮获取授权码
+        常见问题与使用说明👉**[http://barrysong](http://barrysong.vip)**
+        欢迎来聊聊🐧QQ群177917190`
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} 条对话`,
