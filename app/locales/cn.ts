@@ -60,7 +60,7 @@ const cn = {
   },
   Settings: {
     Title: "设置",
-    SubTitle: "使用手册http://barrysong.vip:88",
+    SubTitle: "使用手册http://barrysong.vip:88 ,下方👇输入授权码使用",
     Actions: {
       ClearAll: "清除所有数据",
       ResetAll: "重置所有选项",
