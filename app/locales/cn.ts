@@ -4,9 +4,9 @@ const cn = {
   WIP: "该功能仍在开发中……",
   Error: {
     Unauthorized:
-      `本站为付费模式，点击左下角购物篮获取授权码
-        常见问题与使用说明👉**[http://barrysong](http://barrysong.vip)**
-        欢迎来聊聊🐧QQ群177917190`
+      `本站为付费模式，👉**[商城](https://www.youpumao.xyz/jMJJ7n)**
+       常见问题与使用说明👉**[手册](http://barrysong.vip)**
+       欢迎来聊聊🐧**[QQ群](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=xn4lmS0R7UApQGIzIOmA5Hd6UYpcCjNS&authKey=B7kvjTA5Dy2gcs78MdUQD6y%2Be8HDXYpJHQcUcVfT8vrBEYJQLZ9jqhUPEHaxks2A&noverify=0&group_code=177917190)**`
   },
   ChatItem: {
     ChatItemCount: (count: number) => `${count} 条对话`,
