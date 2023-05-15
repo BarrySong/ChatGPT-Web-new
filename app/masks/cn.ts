@@ -5,7 +5,7 @@ export const CN_MASKS: BuiltinMask[] = [{
      name:"文生图",
      context: [
         {role:"user",
-         content:"从现在开始，当你想发送动图或图片时，请使用 Markdown 格式编写，不要使用反斜线或代码块。如果是动图，请使用格式：：![result](http://scythe-spot-carpenter.glitch.me/search?search_term=<SEARCH+PHRASE>.gif)，如果是图片，请使用格式：![result](https://source.unsplash.com/800x600/?<SEARCH+PHRASE>），如果你已经理解，请回复“明白”，以后都需要遵循这个规则",
+         content:"从现在开始，当你想发送动图或图片时，请你使用 Markdown 格式编写，不要使用反斜线或代码块。如果是动图，请使用格式：：![result](http://scythe-spot-carpenter.glitch.me/search?search_term=<SEARCH+PHRASE>.gif)，如果是图片，请使用格式：![result](https://source.unsplash.com/800x600/?<SEARCH+PHRASE>），如果你已经理解，请回复“明白”，以后都需要遵循这个规则",
          date:"",
         },
      ],
