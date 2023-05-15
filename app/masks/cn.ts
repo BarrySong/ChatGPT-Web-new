@@ -1,26 +1,6 @@
 import { BuiltinMask } from "./typing";
 
-export const CN_MASKS: BuiltinMask[] = [{
-     avatar:"gpt-bot",
-     name:"文生图",
-     context: [
-        {role:"user",
-         content:"从现在开始，请你使用 Markdown 格式编写，不要使用反斜线或代码块。图片请使用格式：![result](https://source.unsplash.com/800x600/?<SEARCH+PHRASE>），如果你已经理解，以后都需要遵循这个规则",
-         date:"",
-        },
-     ],
-     modelConfig:{
-       model:"gpt-3.5-turbo",
-       temperature:1,
-       max_tokens:2000,
-       presence_penalty:0,
-       sendMemory:true,
-       historyMessageCount:32,
-       compressMessageLengthThreshold:1000,
-     },
-     lang:"cn",
-     builtin:true,
-   },
+export const CN_MASKS: BuiltinMask[] = [
   {
     avatar: "1f638",
     name: "文案写手",
