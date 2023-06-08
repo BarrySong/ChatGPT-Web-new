@@ -5,7 +5,7 @@ const cn = {
   Error: {
     Unauthorized:
       `本站为付费模式🛍️[商城](https://www.youpumao.xyz/jMJJ7n)
-       使用说明与常见问题📖[手册](http://barrysong.vip)
+       使用说明与常见问题(目前故障,请在商城查看)📖[手册](http://barrysong.vip)
        欢迎来聊聊🐧[QQ群](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=xn4lmS0R7UApQGIzIOmA5Hd6UYpcCjNS&authKey=B7kvjTA5Dy2gcs78MdUQD6y%2Be8HDXYpJHQcUcVfT8vrBEYJQLZ9jqhUPEHaxks2A&noverify=0&group_code=177917190)`
   },
   ChatItem: {
