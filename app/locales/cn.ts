@@ -5,7 +5,7 @@ const cn = {
   Error: {
     Unauthorized:
       `本站为付费模式🛍️[商城](https://www.youpumao.xyz/jMJJ7n)
-       使用说明与常见问题(目前故障,请在商城查看)📖[手册](http://barrysong.vip)
+       使用说明与常见问题📖[手册](https://flowus.cn/share/293153f4-b412-4a5e-8929-d8bfd15ddcd2)
        欢迎来聊聊🐧[QQ群](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=xn4lmS0R7UApQGIzIOmA5Hd6UYpcCjNS&authKey=B7kvjTA5Dy2gcs78MdUQD6y%2Be8HDXYpJHQcUcVfT8vrBEYJQLZ9jqhUPEHaxks2A&noverify=0&group_code=177917190)`
   },
   ChatItem: {
@@ -60,7 +60,7 @@ const cn = {
   },
   Settings: {
     Title: "设置",
-    SubTitle: "使用手册http://barrysong.vip:88 ,下方👇输入授权码使用",
+    SubTitle: "在下方👇输入授权码使用",
     Actions: {
       ClearAll: "清除所有数据",
       ResetAll: "重置所有选项",
