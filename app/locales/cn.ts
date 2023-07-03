@@ -133,11 +133,6 @@ const cn = {
       SubTitle: "当未压缩的历史消息超过该值时，将进行压缩",
     },
 
-    Token: {
-        Title: "辅助密钥",
-        SubTitle: "测试中,暂未开放",
-        Placeholder: "test",
-      },
 
      Usage: {
        Title: "余额查询",
