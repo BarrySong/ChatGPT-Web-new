@@ -99,7 +99,7 @@ export function SideBar(props: { className?: string }) {
       <div className={styles["sidebar-header"]}>
         <div className={styles["sidebar-title"]}>Talk AI</div>
         <div className={styles["sidebar-sub-title"]}>
-          积极运用AI的打工人将带来巨大的竞争优势！！信息发布站:http://barrysong.vip
+          积极运用AI的打工人将带来巨大的竞争优势！！
         </div>
         <div className={styles["sidebar-logo"] + " no-dark"}>
           <ChatGptIcon />
@@ -159,7 +159,7 @@ export function SideBar(props: { className?: string }) {
             </a>
           </div>
           <div className={styles["sidebar-action"]}>
-            <a href="http://barrysong.vip:88 " target="_blank">
+            <a href="https://flowus.cn/share/293153f4-b412-4a5e-8929-d8bfd15ddcd2 " target="_blank">
               <IconButton icon={<HandbookIcon />} shadow />
             </a>
           </div>
