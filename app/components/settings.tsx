@@ -416,19 +416,19 @@ export function Settings() {
 
           
 
-          <ListItem
-            title={Locale.Settings.Usage.Title}
-            subTitle={
-              showUsage
-                ? loadingUsage
-                  ? Locale.Settings.Usage.IsChecking
-                  : Locale.Settings.Usage.SubTitle(
-                      usage?.used ?? "[?]",
-                      usage?.subscription ?? "[?]",
-                    )
-                : Locale.Settings.Usage.NoAccess
-            }
-          >
+//          <ListItem
+//            title={Locale.Settings.Usage.Title}
+//            subTitle={
+//              showUsage
+//                ? loadingUsage
+//                  ? Locale.Settings.Usage.IsChecking
+//                  : Locale.Settings.Usage.SubTitle(
+//                      usage?.used ?? "[?]",
+//                      usage?.subscription ?? "[?]",
+//                    )
+//                : Locale.Settings.Usage.NoAccess
+//           }
+//          >
             {!showUsage || loadingUsage ? (
               <div />
             ) : (
