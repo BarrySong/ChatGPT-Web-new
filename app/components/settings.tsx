@@ -414,20 +414,7 @@ export function Settings() {
             <></>
           )}
 
-          <ListItem
-            title={Locale.Settings.Token.Title}
-            subTitle={Locale.Settings.Token.SubTitle}
-          >
-            <PasswordInput
-              value={accessStore.token}
-              type="text"
-              placeholder={Locale.Settings.Token.Placeholder}
-              onChange={(e) => {
-                accessStore.updateToken(e.currentTarget.value);
-              }}
-              disabled //添加这一行来禁用输入框 
-            />
-          </ListItem>
+          
 
           <ListItem
             title={Locale.Settings.Usage.Title}
