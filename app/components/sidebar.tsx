@@ -159,7 +159,7 @@ export function SideBar(props: { className?: string }) {
             </a>
           </div>
           <div className={styles["sidebar-action"]}>
-            <a href="https://flowus.cn/df1dc573-09fb-4a5d-83bf-17f46e960460" target="_blank">
+            <a href="https://flowus.cn/share/df1dc573-09fb-4a5d-83bf-17f46e960460" target="_blank">
               <IconButton icon={<HandbookIcon />} shadow />
             </a>
           </div>
